@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="books">
+<rect width="600" height="450" fill="#E3F2E1"/>
+<ellipse cx="300" cy="388" rx="190" ry="16" fill="#000" opacity=".08"/>
+
+<rect x="140" y="320" width="320" height="50" rx="6" fill="#C93C3C"/><rect x="150" y="332" width="300" height="6" fill="#fff" opacity=".6"/>
+<rect x="160" y="268" width="290" height="52" rx="6" fill="#1F8A5B"/><rect x="170" y="280" width="270" height="6" fill="#fff" opacity=".6"/>
+<rect x="130" y="216" width="300" height="52" rx="6" fill="#2B5FA8"/><rect x="140" y="228" width="280" height="6" fill="#fff" opacity=".6"/>
+<rect x="170" y="164" width="270" height="52" rx="6" fill="#FFC93C"/><rect x="180" y="176" width="250" height="6" fill="#12213A" opacity=".5"/>
+<rect x="150" y="112" width="290" height="52" rx="6" fill="#8E4FB0"/><rect x="160" y="124" width="270" height="6" fill="#fff" opacity=".6"/>
+</svg>

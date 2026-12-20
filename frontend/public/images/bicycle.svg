@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="bicycle">
+<rect width="600" height="450" fill="#DDEBF7"/>
+<ellipse cx="300" cy="388" rx="190" ry="16" fill="#000" opacity=".08"/>
+
+<g fill="none" stroke="#12213A" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="170" cy="300" r="78"/><circle cx="430" cy="300" r="78"/>
+<path d="M170 300 L260 200 L370 200 L430 300 M260 200 L300 300 L170 300 M300 300 L370 200"/>
+<path d="M260 200 L250 172 M232 172 L278 172 M370 200 L392 160 M376 158 L420 168"/>
+</g>
+<circle cx="300" cy="300" r="14" fill="#FFC93C" stroke="#12213A" stroke-width="6"/>
+<g stroke="#12213A" stroke-width="3" opacity=".5"><path d="M170 300 L170 222 M170 300 L248 300 M170 300 L115 355 M430 300 L430 222 M430 300 L508 300 M430 300 L375 355"/></g>
+<rect x="224" y="162" width="62" height="14" rx="7" fill="#12213A"/>
+</svg>

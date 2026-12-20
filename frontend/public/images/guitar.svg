@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="guitar">
+<rect width="600" height="450" fill="#F3E3CF"/>
+<ellipse cx="300" cy="388" rx="190" ry="16" fill="#000" opacity=".08"/>
+
+<g transform="rotate(-35 300 225)">
+<rect x="288" y="20" width="26" height="170" rx="5" fill="#5A3A22"/>
+<rect x="278" y="8" width="46" height="46" rx="8" fill="#3C2414"/>
+<g fill="#FFC93C"><circle cx="270" cy="18" r="5"/><circle cx="270" cy="34" r="5"/><circle cx="270" cy="48" r="5"/><circle cx="332" cy="18" r="5"/><circle cx="332" cy="34" r="5"/><circle cx="332" cy="48" r="5"/></g>
+<path d="M301 180 C230 175 205 220 235 255 C195 290 215 375 301 378 C387 375 407 290 367 255 C397 220 372 175 301 180 Z" fill="#D9892B" stroke="#7A4310" stroke-width="7"/>
+<circle cx="301" cy="270" r="30" fill="#2A1608"/><circle cx="301" cy="270" r="36" fill="none" stroke="#7A4310" stroke-width="5"/>
+<rect x="268" y="338" width="66" height="12" rx="4" fill="#3C2414"/>
+<g stroke="#fff" stroke-width="1.6" opacity=".9"><path d="M295 40 V340 M301 40 V340 M307 40 V340"/></g>
+</g>
+</svg>

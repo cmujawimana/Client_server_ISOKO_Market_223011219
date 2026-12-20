@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-label="sneakers">
+<rect width="600" height="450" fill="#FDE0E0"/>
+<ellipse cx="300" cy="388" rx="190" ry="16" fill="#000" opacity=".08"/>
+
+<path d="M110 300 L110 230 Q110 205 140 200 L215 195 Q250 240 300 250 L430 262 Q500 270 505 310 L505 330 L110 330 Z" fill="#fff" stroke="#12213A" stroke-width="7" stroke-linejoin="round"/>
+<path d="M110 300 Q300 290 505 310 L505 345 Q300 352 110 340 Z" fill="#12213A"/>
+<path d="M215 195 Q250 240 300 250 L430 262 Q480 266 495 285 Q380 285 300 280 Q215 265 190 210 Z" fill="#C93C3C"/>
+<g stroke="#12213A" stroke-width="6" stroke-linecap="round"><path d="M225 215 l30 -12 M245 235 l30 -12 M268 250 l30 -12"/></g>
+<rect x="125" y="215" width="40" height="55" rx="10" fill="#FFC93C"/>
+</svg>
